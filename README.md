@@ -18,7 +18,9 @@ I am a junior developer dedicated to building scalable, user-focused web applica
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=Dubem-source&show_icons=true&theme=tokyonight)
 
 ---
-[![X (Twitter)](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/Miracle1576420)
 
 ### 📫 Connect with me:
+[![X (Twitter)](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/Miracle1576420)
+
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/linkedin.com/in/emmanuel-chidubem-m-663851377)
