@@ -4,7 +4,7 @@
 
 I am a junior developer dedicated to building scalable, user-focused web applications. I enjoy solving complex problems and turning ideas into clean, functional code.
 
-- 🔭 **Current Project:** [Campus Hub](https://github.com/Dubem-source) - A housing solution platform for students.
+- 🔭 **Current Project:** [CampusHub](https://www.mycampushub.com.ng/) - A housing solution platform for students.
 - 🌱 **Learning:** Advanced Backend Architecture and Cloud Integration.
 - 💻 **Tech Stack:** Next.js, React, TypeScript, Node.js, and Supabase.
 - 🎓 **Education:** 200L Software Engineering at Federal University of Technology Owerri.
